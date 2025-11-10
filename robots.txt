@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://lock-b17.pages.dev/sitemap.xml
